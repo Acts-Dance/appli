@@ -1,0 +1,324 @@
+{
+ "v": 1,
+ "saison": "2026-2027",
+ "ecole": {
+  "nom": "ACTS / École de danse contemporaine de Paris®",
+  "courriel": "contact@acts-dance.com",
+  "site": "www.acts-dance.com"
+ },
+ "salles": [
+  {
+   "nom": "Micadanses – Noces",
+   "adresse": "20 rue Geoffroy-l’Asnier, 75004 Paris"
+  },
+  {
+   "nom": "Regard du Cygne",
+   "adresse": "210 rue de Belleville, 75020 Paris"
+  }
+ ],
+ "almanach": [
+  {
+   "lundi": "2026-09-14",
+   "libelle": "Réunion de rentrée (dimanche 20 septembre)",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-09-21",
+   "libelle": "GRAHAM WEEK",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-09-28",
+   "libelle": "COURS REGULIERS",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-10-05",
+   "libelle": "THEO SAMSWORTH",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-10-12",
+   "libelle": "THEO SAMSWORTH",
+   "cours": true,
+   "regard": [
+    "2026-10-16"
+   ],
+   "feries": []
+  },
+  {
+   "lundi": "2026-10-19",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-10-26",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-11-02",
+   "libelle": "PAP WEEK",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-11-09",
+   "libelle": "COURS REGULIERS",
+   "cours": true,
+   "regard": [],
+   "feries": [
+    {
+     "date": "2026-11-11",
+     "lib": "Armistice"
+    }
+   ]
+  },
+  {
+   "lundi": "2026-11-16",
+   "libelle": "COURS REGULIERS",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-11-23",
+   "libelle": "HARRIS GKEKAS",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-11-30",
+   "libelle": "HARRIS GKEKAS",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-12-07",
+   "libelle": "PAP WEEK",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-12-14",
+   "libelle": "TECHNIQUE WEEK – ADRIEN MARTINS",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2026-12-21",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": [
+    {
+     "date": "2026-12-25",
+     "lib": "Noël"
+    }
+   ]
+  },
+  {
+   "lundi": "2026-12-28",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": [
+    {
+     "date": "2027-01-01",
+     "lib": "Jour de l’an"
+    }
+   ]
+  },
+  {
+   "lundi": "2027-01-04",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-01-11",
+   "libelle": "RESODANCER",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-01-18",
+   "libelle": "RESODANCER",
+   "cours": true,
+   "regard": [
+    "2027-01-22"
+   ],
+   "feries": []
+  },
+  {
+   "lundi": "2027-01-25",
+   "libelle": "TECHNIQUE WEEK",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-02-01",
+   "libelle": "YAEL BEN EZER",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-02-08",
+   "libelle": "YAEL BEN EZER",
+   "cours": true,
+   "regard": [
+    "2027-02-13"
+   ],
+   "feries": []
+  },
+  {
+   "lundi": "2027-02-15",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-02-22",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-03-01",
+   "libelle": "PAP WEEK",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-03-08",
+   "libelle": "COURS REGULIERS",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-03-15",
+   "libelle": "COURS REGULIERS",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-03-22",
+   "libelle": "ADRIEN MARTINS",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-03-29",
+   "libelle": "ADRIEN MARTINS",
+   "cours": true,
+   "regard": [
+    "2027-04-02"
+   ],
+   "feries": [
+    {
+     "date": "2027-03-29",
+     "lib": "Lundi de Pâques"
+    }
+   ]
+  },
+  {
+   "lundi": "2027-04-05",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-04-12",
+   "libelle": "",
+   "cours": false,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-04-19",
+   "libelle": "KEVIN BERRICHE",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-04-26",
+   "libelle": "KEVIN BERRICHE",
+   "cours": true,
+   "regard": [
+    "2027-04-30"
+   ],
+   "feries": []
+  },
+  {
+   "lundi": "2027-05-03",
+   "libelle": "COURS REGULIERS",
+   "cours": true,
+   "regard": [],
+   "feries": [
+    {
+     "date": "2027-05-06",
+     "lib": "Ascension"
+    }
+   ]
+  },
+  {
+   "lundi": "2027-05-10",
+   "libelle": "PAP WEEK",
+   "cours": true,
+   "regard": [],
+   "feries": []
+  },
+  {
+   "lundi": "2027-05-17",
+   "libelle": "",
+   "cours": true,
+   "regard": [],
+   "feries": [
+    {
+     "date": "2027-05-17",
+     "lib": "Lundi de Pentecôte"
+    }
+   ]
+  },
+  {
+   "lundi": "2027-05-24",
+   "libelle": "Regard du Cygne (samedi 29 mai)",
+   "cours": true,
+   "regard": [
+    "2027-05-29"
+   ],
+   "feries": []
+  }
+ ],
+ "semaines": {},
+ "genere": "2026-12-17T18:49:15.816Z"
+}
