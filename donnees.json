@@ -1,10 +1,42 @@
 {
- "v": 1,
+ "v": 2,
  "saison": "2026-2027",
+ "almanachHTML": "<div class=\"alm\"><style>\n.alm{font-family:Inter,system-ui,sans-serif;color:#14161c;background:#fff;padding:4px}.alm h2{margin:0 0 4px;font-size:20px}.alm .alg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}.alm .alg span{padding:4px 10px;border-radius:99px;font-weight:600;font-size:12px}\n.alm .acols{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.alm .amh{font-weight:700;font-size:12px;text-align:center;padding:5px 2px;border-bottom:2px solid #14161c;margin-bottom:3px}\n.alm .ac{min-height:30px;padding:2px 4px;border-bottom:1px solid #e5e7eb;display:flex;flex-direction:column;font-size:10px;line-height:1.15;-webkit-print-color-adjust:exact;print-color-adjust:exact}.alm .ac span{font-weight:600}.alm .ac i{font-style:normal;font-size:9.5px}.alm .ac b{font-size:10px}\n.alm,.alm *{box-sizing:border-box}.alm .ao{background:#f4f5f7;color:#8a8f98}.alm .ax{border:0}.alm .afe{color:#b91c1c;padding-left:3px}.alm .ar{font-weight:700}.alm .anote{font-size:10px;color:#6b7280;margin-top:8px}\n.alm .ahd{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:8px}.alm .alogo{height:54px}.alm .ahd h2{margin:0}.alm .ahd .alg{margin:0 0 0 auto}\n.alm.pr{width:287mm;padding:0;font-size:6pt}.alm.pr .ahd{height:12mm;gap:4mm;margin-bottom:1mm;flex-wrap:nowrap}.alm.pr .alogo{height:11.5mm}.alm.pr h2{font-size:14pt}.alm.pr .alg{gap:1.2mm}.alm.pr .alg span{font-size:6.5pt;padding:.7mm 2mm}\n.alm.pr .acols{gap:.8mm}.alm.pr .amh{font-size:7pt;white-space:nowrap;padding:.8mm 0;margin-bottom:.5mm}.alm.pr .ac{height:5.6mm;min-height:0;padding:.3mm .8mm;font-size:5.5pt;overflow:hidden;line-height:1.1;flex-direction:row;flex-wrap:wrap;column-gap:1.2mm;align-content:flex-start}\n.alm.pr .ac span{min-width:5.4mm;white-space:nowrap;flex:none}.alm .ac span{white-space:nowrap}.alm.pr .ac i,.alm.pr .ac b{font-size:5.3pt}.alm.pr .afe{padding-left:.6mm}.alm.pr .anote{font-size:5.3pt;margin-top:.8mm}\n</style><div class=\"ahd\"><h2>Planning 2026-2027</h2><div class=\"alg\"><span style=\"background:#1d4ed8;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\">Cours · 8 sem.</span><span style=\"background:#4b2a5e;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\">Graham week · 1 sem.</span><span style=\"background:#f08c00;color:#1b1300;-webkit-print-color-adjust:exact;print-color-adjust:exact\">PAP · 5 sem.</span><span style=\"background:#d62828;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\">Artiste · 13 sem.</span><span style=\"background:#0b0b0c;color:#d6d6d6;-webkit-print-color-adjust:exact;print-color-adjust:exact\">Vacances · 9 sem.</span><span style=\"background:#fff;color:#b91c1c;border:1px solid #14161c;box-shadow:inset 5px 0 0 #9ca3af;padding-left:12px\">Jour férié</span><span style=\"background:#6d0a1a;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\">★ Regard du Cygne</span><span style=\"background:#e0a800;color:#1b1300;-webkit-print-color-adjust:exact;print-color-adjust:exact\">Examens</span><span style=\"border:1px solid #ccc;color:#6b7280\">Week-end</span></div></div>\n<div class=\"acols\"><div class=\"am\"><div class=\"amh\">Septembre 2026</div><div class=\"ac ao\"><span>M 1</span></div><div class=\"ac ao\"><span>M 2</span></div><div class=\"ac ao\"><span>J 3</span></div><div class=\"ac ao\"><span>V 4</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 5</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 6</span></div><div class=\"ac ao\"><span>L 7</span></div><div class=\"ac ao\"><span>M 8</span></div><div class=\"ac ao\"><span>M 9</span></div><div class=\"ac ao\"><span>J 10</span></div><div class=\"ac ao\"><span>V 11</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 12</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 13</span></div><div class=\"ac ao\"><span>L 14</span></div><div class=\"ac ao\"><span>M 15</span></div><div class=\"ac ao\"><span>M 16</span></div><div class=\"ac ao\"><span>J 17</span></div><div class=\"ac ao\"><span>V 18</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 19</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 20</span><i>10:00/12:00 – Réunion de rentrée</i></div><div class=\"ac\" style=\"background:#4b2a5e;color:#fff\"><span>L 21</span><b>Graham week</b></div><div class=\"ac\" style=\"background:#4b2a5e;color:#fff\"><span>M 22</span></div><div class=\"ac\" style=\"background:#4b2a5e;color:#fff\"><span>M 23</span></div><div class=\"ac\" style=\"background:#4b2a5e;color:#fff\"><span>J 24</span></div><div class=\"ac\" style=\"background:#4b2a5e;color:#fff\"><span>V 25</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 26</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 27</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>L 28</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 29</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 30</span><i>Théorie</i></div><div class=\"ac ax\"></div></div><div class=\"am\"><div class=\"amh\">Octobre 2026</div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>J 1</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>V 2</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 3</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 4</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 5</span><b>Artiste : Theo Samsworth</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 6</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 7</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 8</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 9</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 10</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 11</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 12</span><b>Artiste : Theo Samsworth</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 13</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 14</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 15</span></div><div class=\"ac\" style=\"background:#6d0a1a;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>V 16</span><i class=\"ar\">★ Regard du Cygne</i></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 17</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 18</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 19</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 20</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 21</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 22</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>V 23</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 24</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 25</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 26</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 27</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 28</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 29</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>V 30</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 31</span></div></div><div class=\"am\"><div class=\"amh\">Novembre 2026</div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #0b0b0c;outline:1px solid #14161c;outline-offset:-1px\"><span>D 1</span><b>Vacances</b><b class=\"afe\">Férié · Toussaint</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>L 2</span><b>Fermé · retour des vacances</b></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 3</span><b>PAP</b></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 4</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>J 5</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>V 6</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 7</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 8</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>L 9</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 10</span></div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #1d4ed8;outline:1px solid #14161c;outline-offset:-1px\"><span>M 11</span><b class=\"afe\">Férié · Armistice</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>J 12</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>V 13</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 14</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 15</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>L 16</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 17</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 18</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>J 19</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>V 20</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 21</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 22</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>L 23</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 24</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 25</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>J 26</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>V 27</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 28</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 29</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>L 30</span><b>PAP</b></div><div class=\"ac ax\"></div></div><div class=\"am\"><div class=\"amh\">Décembre 2026</div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 1</span><b>PAP</b></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 2</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>J 3</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>V 4</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 5</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 6</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>L 7</span><b>PAP</b></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 8</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 9</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>J 10</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>V 11</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 12</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 13</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 14</span><b>Artiste : Technique Week – Adrien Martins</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 15</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 16</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 17</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 18</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 19</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 20</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 21</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 22</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 23</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 24</span></div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #0b0b0c;outline:1px solid #14161c;outline-offset:-1px\"><span>V 25</span><b class=\"afe\">Férié · Noël</b></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 26</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 27</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 28</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 29</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 30</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 31</span></div></div><div class=\"am\"><div class=\"amh\">Janvier 2027</div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #0b0b0c;outline:1px solid #14161c;outline-offset:-1px\"><span>V 1</span><b>Vacances</b><b class=\"afe\">Férié · Jour de l’an</b></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 2</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 3</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 4</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 5</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 6</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 7</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>V 8</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 9</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 10</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>L 11</span><b>Fermé · retour des vacances</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 12</span><b>Artiste : Resodancer</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 13</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 14</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 15</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 16</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 17</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 18</span><b>Artiste : Resodancer</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 19</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 20</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 21</span></div><div class=\"ac\" style=\"background:#6d0a1a;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>V 22</span><i class=\"ar\">★ Regard du Cygne</i></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 23</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 24</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>L 25</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 26</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 27</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>J 28</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>V 29</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 30</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 31</span></div></div><div class=\"am\"><div class=\"amh\">Février 2027</div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 1</span><b>Artiste : Yael Ben Ezer</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 2</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 3</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 4</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 5</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 6</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 7</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 8</span><b>Artiste : Yael Ben Ezer</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 9</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 10</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 11</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 12</span></div><div class=\"ac\" style=\"background:#6d0a1a;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>S 13</span><i class=\"ar\">★ Regard du Cygne</i></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 14</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 15</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 16</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 17</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 18</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>V 19</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 20</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 21</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 22</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 23</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 24</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 25</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>V 26</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 27</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 28</span></div><div class=\"ac ax\"></div><div class=\"ac ax\"></div><div class=\"ac ax\"></div></div><div class=\"am\"><div class=\"amh\">Mars 2027</div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>L 1</span><b>Fermé · retour des vacances</b></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 2</span><b>PAP</b></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 3</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>J 4</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>V 5</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 6</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 7</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>L 8</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 9</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 10</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>J 11</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>V 12</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 13</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 14</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>L 15</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 16</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 17</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>J 18</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>V 19</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 20</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 21</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 22</span><b>Artiste : Adrien Martins</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 23</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 24</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 25</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 26</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 27</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 28</span></div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #d62828;outline:1px solid #14161c;outline-offset:-1px\"><span>L 29</span><b>Artiste : Adrien Martins</b><b class=\"afe\">Férié · Lundi de Pâques</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 30</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 31</span></div></div><div class=\"am\"><div class=\"amh\">Avril 2027</div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 1</span><b>Artiste : Adrien Martins</b></div><div class=\"ac\" style=\"background:#6d0a1a;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>V 2</span><i class=\"ar\">★ Regard du Cygne</i></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 3</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 4</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 5</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 6</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 7</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 8</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>V 9</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 10</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 11</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>L 12</span><b>Vacances</b></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 13</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>M 14</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>J 15</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6\"><span>V 16</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 17</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 18</span></div><div class=\"ac\" style=\"background:#0b0b0c;color:#d6d6d6;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>L 19</span><b>Fermé · retour des vacances</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 20</span><b>Artiste : Kevin Berriche</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 21</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 22</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 23</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 24</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 25</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 26</span><b>Artiste : Kevin Berriche</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 27</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 28</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 29</span></div><div class=\"ac\" style=\"background:#6d0a1a;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>V 30</span><i class=\"ar\">★ Regard du Cygne</i></div><div class=\"ac ax\"></div></div><div class=\"am\"><div class=\"amh\">Mai 2027</div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #d62828;outline:1px solid #14161c;outline-offset:-1px\"><span>S 1</span><b>Artiste : Kevin Berriche</b><b class=\"afe\">Férié · Fête du travail</b></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 2</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>L 3</span><b>Cours</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 4</span></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>M 5</span><i>Théorie</i></div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #1d4ed8;outline:1px solid #14161c;outline-offset:-1px\"><span>J 6</span><b class=\"afe\">Férié · Ascension</b></div><div class=\"ac\" style=\"background:#1d4ed8;color:#fff\"><span>V 7</span></div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #1d4ed8;outline:1px solid #14161c;outline-offset:-1px\"><span>S 8</span><b class=\"afe\">Férié · Victoire 1945</b></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 9</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>L 10</span><b>PAP</b></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 11</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>M 12</span></div><div class=\"ac\" style=\"background:#f08c00;color:#1b1300\"><span>J 13</span></div><div class=\"ac\" style=\"background:#e0a800;color:#1b1300;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>V 14</span><i>Examens</i></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 15</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 16</span></div><div class=\"ac\" style=\"background:#fff;color:#14161c;box-shadow:inset 5px 0 0 #d62828;outline:1px solid #14161c;outline-offset:-1px\"><span>L 17</span><b>Artiste à définir</b><b class=\"afe\">Férié · Lundi de Pentecôte</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 18</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 19</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 20</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 21</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 22</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 23</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>L 24</span><b>Artiste à définir</b></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 25</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>M 26</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>J 27</span></div><div class=\"ac\" style=\"background:#d62828;color:#fff\"><span>V 28</span></div><div class=\"ac\" style=\"background:#6d0a1a;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact\"><span>S 29</span><i class=\"ar\">★ Regard du Cygne</i></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 30</span></div><div class=\"ac ao\"><span>L 31</span></div></div><div class=\"am\"><div class=\"amh\">Juin 2027</div><div class=\"ac ao\"><span>M 1</span></div><div class=\"ac ao\"><span>M 2</span></div><div class=\"ac ao\"><span>J 3</span></div><div class=\"ac ao\"><span>V 4</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 5</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 6</span></div><div class=\"ac ao\"><span>L 7</span></div><div class=\"ac ao\"><span>M 8</span></div><div class=\"ac ao\"><span>M 9</span></div><div class=\"ac ao\"><span>J 10</span></div><div class=\"ac ao\"><span>V 11</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 12</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 13</span></div><div class=\"ac ao\"><span>L 14</span></div><div class=\"ac ao\"><span>M 15</span></div><div class=\"ac ao\"><span>M 16</span></div><div class=\"ac ao\"><span>J 17</span></div><div class=\"ac ao\"><span>V 18</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 19</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 20</span></div><div class=\"ac ao\"><span>L 21</span></div><div class=\"ac ao\"><span>M 22</span></div><div class=\"ac ao\"><span>M 23</span></div><div class=\"ac ao\"><span>J 24</span></div><div class=\"ac ao\"><span>V 25</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>S 26</span></div><div class=\"ac\" style=\"background:#fff;color:#6b7280\"><span>D 27</span></div><div class=\"ac ao\"><span>L 28</span></div><div class=\"ac ao\"><span>M 29</span></div><div class=\"ac ao\"><span>M 30</span></div><div class=\"ac ax\"></div></div></div>\n</div>",
+ "grilles": {
+  "2026-09-21": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">21 au 25 septembre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:25%;height:25%;left:0%;width:100%;background:#ffd500;color:#000\"><b>REUNION DE RENTREE</b></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Pasqualina et Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:25%;height:75%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Pasqualina et Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:25%;height:75%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Pasqualina et Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:25%;height:75%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Pasqualina et Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:25%;height:75%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Pasqualina et Lucrezia</span></div></div></div></div></div>",
+  "2026-09-28": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">28 septembre au 02 octobre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:25%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:62.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div></div></div>",
+  "2026-10-05": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">05 au 09 octobre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div></div></div>",
+  "2026-10-12": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">12 au 16 octobre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:4.62mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-h\" style=\"top:0%;height:4.62mm;line-height:4.62mm\">09h00</div><div class=\"edt-h\" style=\"top:3.8461538461538463%;height:4.62mm;line-height:4.62mm\">09h30</div><div class=\"edt-h\" style=\"top:7.6923076923076925%;height:4.62mm;line-height:4.62mm\">10h00</div><div class=\"edt-h\" style=\"top:11.538461538461538%;height:4.62mm;line-height:4.62mm\">10h30</div><div class=\"edt-h\" style=\"top:15.384615384615385%;height:4.62mm;line-height:4.62mm\">11h00</div><div class=\"edt-h\" style=\"top:19.230769230769234%;height:4.62mm;line-height:4.62mm\">11h30</div><div class=\"edt-h\" style=\"top:23.076923076923077%;height:4.62mm;line-height:4.62mm\">12h00</div><div class=\"edt-h\" style=\"top:26.923076923076923%;height:4.62mm;line-height:4.62mm\">12h30</div><div class=\"edt-h\" style=\"top:30.76923076923077%;height:4.62mm;line-height:4.62mm\">13h00</div><div class=\"edt-h\" style=\"top:34.61538461538461%;height:4.62mm;line-height:4.62mm\">13h30</div><div class=\"edt-h\" style=\"top:38.46153846153847%;height:4.62mm;line-height:4.62mm\">14h00</div><div class=\"edt-h\" style=\"top:42.30769230769231%;height:4.62mm;line-height:4.62mm\">14h30</div><div class=\"edt-h\" style=\"top:46.15384615384615%;height:4.62mm;line-height:4.62mm\">15h00</div><div class=\"edt-h\" style=\"top:50%;height:4.62mm;line-height:4.62mm\">15h30</div><div class=\"edt-h\" style=\"top:53.84615384615385%;height:4.62mm;line-height:4.62mm\">16h00</div><div class=\"edt-h\" style=\"top:57.692307692307686%;height:4.62mm;line-height:4.62mm\">16h30</div><div class=\"edt-h\" style=\"top:61.53846153846154%;height:4.62mm;line-height:4.62mm\">17h00</div><div class=\"edt-h\" style=\"top:65.38461538461539%;height:4.62mm;line-height:4.62mm\">17h30</div><div class=\"edt-h\" style=\"top:69.23076923076923%;height:4.62mm;line-height:4.62mm\">18h00</div><div class=\"edt-h\" style=\"top:73.07692307692307%;height:4.62mm;line-height:4.62mm\">18h30</div><div class=\"edt-h\" style=\"top:76.92307692307693%;height:4.62mm;line-height:4.62mm\">19h00</div><div class=\"edt-h\" style=\"top:80.76923076923077%;height:4.62mm;line-height:4.62mm\">19h30</div><div class=\"edt-h\" style=\"top:84.61538461538461%;height:4.62mm;line-height:4.62mm\">20h00</div><div class=\"edt-h\" style=\"top:88.46153846153845%;height:4.62mm;line-height:4.62mm\">20h30</div><div class=\"edt-h\" style=\"top:92.3076923076923%;height:4.62mm;line-height:4.62mm\">21h00</div><div class=\"edt-h\" style=\"top:96.15384615384616%;height:4.62mm;line-height:4.62mm\">21h30</div><div class=\"edt-h\" style=\"top:100%;height:4.62mm;line-height:4.62mm\">22h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Regard du Cygne</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:38.46153846153847%;height:42.30769230769231%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Theo Samsworth</span></div><div class=\"edt-b\" style=\"top:80.76923076923077%;height:19.230769230769234%;left:0%;width:100%;background:#962015;color:#fff\"><b>PRESENTATION PUBLIQUE</b></div></div></div></div></div>",
+  "2026-11-02": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">02 au 06 novembre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Pas de cours</span></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div></div></div>",
+  "2026-11-09": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">09 au 13 novembre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Férié</div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Férié</span></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div></div></div>",
+  "2026-11-16": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">16 au 20 novembre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div></div></div>",
+  "2026-11-23": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">23 au 27 novembre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PROJET “Le Sacre du Printemps”</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PROJET “Le Sacre du Printemps”</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PROJET “Le Sacre du Printemps”</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PROJET “Le Sacre du Printemps”</b><span>Lou-Ann</span></div></div></div></div></div>",
+  "2026-11-30": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">30 novembre au 04 décembre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PROJET “Le Sacre du Printemps”</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PROJET “Le Sacre du Printemps”</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PROJET “Le Sacre du Printemps”</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PROJET “Le Sacre du Printemps”</b><span>Lou-Ann</span></div></div></div></div></div>",
+  "2026-12-07": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">07 au 11 décembre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div></div></div>",
+  "2026-12-14": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">14 au 18 décembre 2026</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div></div></div>",
+  "2027-01-11": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">11 au 15 janvier 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\"></div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Pas de cours</span></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div></div></div></div></div>",
+  "2027-01-18": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">18 au 22 janvier 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:4.62mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-h\" style=\"top:0%;height:4.62mm;line-height:4.62mm\">09h00</div><div class=\"edt-h\" style=\"top:3.8461538461538463%;height:4.62mm;line-height:4.62mm\">09h30</div><div class=\"edt-h\" style=\"top:7.6923076923076925%;height:4.62mm;line-height:4.62mm\">10h00</div><div class=\"edt-h\" style=\"top:11.538461538461538%;height:4.62mm;line-height:4.62mm\">10h30</div><div class=\"edt-h\" style=\"top:15.384615384615385%;height:4.62mm;line-height:4.62mm\">11h00</div><div class=\"edt-h\" style=\"top:19.230769230769234%;height:4.62mm;line-height:4.62mm\">11h30</div><div class=\"edt-h\" style=\"top:23.076923076923077%;height:4.62mm;line-height:4.62mm\">12h00</div><div class=\"edt-h\" style=\"top:26.923076923076923%;height:4.62mm;line-height:4.62mm\">12h30</div><div class=\"edt-h\" style=\"top:30.76923076923077%;height:4.62mm;line-height:4.62mm\">13h00</div><div class=\"edt-h\" style=\"top:34.61538461538461%;height:4.62mm;line-height:4.62mm\">13h30</div><div class=\"edt-h\" style=\"top:38.46153846153847%;height:4.62mm;line-height:4.62mm\">14h00</div><div class=\"edt-h\" style=\"top:42.30769230769231%;height:4.62mm;line-height:4.62mm\">14h30</div><div class=\"edt-h\" style=\"top:46.15384615384615%;height:4.62mm;line-height:4.62mm\">15h00</div><div class=\"edt-h\" style=\"top:50%;height:4.62mm;line-height:4.62mm\">15h30</div><div class=\"edt-h\" style=\"top:53.84615384615385%;height:4.62mm;line-height:4.62mm\">16h00</div><div class=\"edt-h\" style=\"top:57.692307692307686%;height:4.62mm;line-height:4.62mm\">16h30</div><div class=\"edt-h\" style=\"top:61.53846153846154%;height:4.62mm;line-height:4.62mm\">17h00</div><div class=\"edt-h\" style=\"top:65.38461538461539%;height:4.62mm;line-height:4.62mm\">17h30</div><div class=\"edt-h\" style=\"top:69.23076923076923%;height:4.62mm;line-height:4.62mm\">18h00</div><div class=\"edt-h\" style=\"top:73.07692307692307%;height:4.62mm;line-height:4.62mm\">18h30</div><div class=\"edt-h\" style=\"top:76.92307692307693%;height:4.62mm;line-height:4.62mm\">19h00</div><div class=\"edt-h\" style=\"top:80.76923076923077%;height:4.62mm;line-height:4.62mm\">19h30</div><div class=\"edt-h\" style=\"top:84.61538461538461%;height:4.62mm;line-height:4.62mm\">20h00</div><div class=\"edt-h\" style=\"top:88.46153846153845%;height:4.62mm;line-height:4.62mm\">20h30</div><div class=\"edt-h\" style=\"top:92.3076923076923%;height:4.62mm;line-height:4.62mm\">21h00</div><div class=\"edt-h\" style=\"top:96.15384615384616%;height:4.62mm;line-height:4.62mm\">21h30</div><div class=\"edt-h\" style=\"top:100%;height:4.62mm;line-height:4.62mm\">22h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Regard du Cygne</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:38.46153846153847%;height:42.30769230769231%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Resodancer</span></div><div class=\"edt-b\" style=\"top:80.76923076923077%;height:19.230769230769234%;left:0%;width:100%;background:#962015;color:#fff\"><b>PRESENTATION PUBLIQUE</b></div></div></div></div></div>",
+  "2027-01-25": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">25 au 29 janvier 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#962015;color:#fff\"><b>CONTEMPORAIN</b><span>Adrien</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#962015;color:#fff\"><b>CONTEMPORAIN</b><span>Adrien</span></div></div></div></div></div>",
+  "2027-02-01": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">01 au 05 février 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div></div></div>",
+  "2027-02-08": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">08 au 12 février 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:4.62mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-h\" style=\"top:0%;height:4.62mm;line-height:4.62mm\">09h00</div><div class=\"edt-h\" style=\"top:3.8461538461538463%;height:4.62mm;line-height:4.62mm\">09h30</div><div class=\"edt-h\" style=\"top:7.6923076923076925%;height:4.62mm;line-height:4.62mm\">10h00</div><div class=\"edt-h\" style=\"top:11.538461538461538%;height:4.62mm;line-height:4.62mm\">10h30</div><div class=\"edt-h\" style=\"top:15.384615384615385%;height:4.62mm;line-height:4.62mm\">11h00</div><div class=\"edt-h\" style=\"top:19.230769230769234%;height:4.62mm;line-height:4.62mm\">11h30</div><div class=\"edt-h\" style=\"top:23.076923076923077%;height:4.62mm;line-height:4.62mm\">12h00</div><div class=\"edt-h\" style=\"top:26.923076923076923%;height:4.62mm;line-height:4.62mm\">12h30</div><div class=\"edt-h\" style=\"top:30.76923076923077%;height:4.62mm;line-height:4.62mm\">13h00</div><div class=\"edt-h\" style=\"top:34.61538461538461%;height:4.62mm;line-height:4.62mm\">13h30</div><div class=\"edt-h\" style=\"top:38.46153846153847%;height:4.62mm;line-height:4.62mm\">14h00</div><div class=\"edt-h\" style=\"top:42.30769230769231%;height:4.62mm;line-height:4.62mm\">14h30</div><div class=\"edt-h\" style=\"top:46.15384615384615%;height:4.62mm;line-height:4.62mm\">15h00</div><div class=\"edt-h\" style=\"top:50%;height:4.62mm;line-height:4.62mm\">15h30</div><div class=\"edt-h\" style=\"top:53.84615384615385%;height:4.62mm;line-height:4.62mm\">16h00</div><div class=\"edt-h\" style=\"top:57.692307692307686%;height:4.62mm;line-height:4.62mm\">16h30</div><div class=\"edt-h\" style=\"top:61.53846153846154%;height:4.62mm;line-height:4.62mm\">17h00</div><div class=\"edt-h\" style=\"top:65.38461538461539%;height:4.62mm;line-height:4.62mm\">17h30</div><div class=\"edt-h\" style=\"top:69.23076923076923%;height:4.62mm;line-height:4.62mm\">18h00</div><div class=\"edt-h\" style=\"top:73.07692307692307%;height:4.62mm;line-height:4.62mm\">18h30</div><div class=\"edt-h\" style=\"top:76.92307692307693%;height:4.62mm;line-height:4.62mm\">19h00</div><div class=\"edt-h\" style=\"top:80.76923076923077%;height:4.62mm;line-height:4.62mm\">19h30</div><div class=\"edt-h\" style=\"top:84.61538461538461%;height:4.62mm;line-height:4.62mm\">20h00</div><div class=\"edt-h\" style=\"top:88.46153846153845%;height:4.62mm;line-height:4.62mm\">20h30</div><div class=\"edt-h\" style=\"top:92.3076923076923%;height:4.62mm;line-height:4.62mm\">21h00</div><div class=\"edt-h\" style=\"top:96.15384615384616%;height:4.62mm;line-height:4.62mm\">21h30</div><div class=\"edt-h\" style=\"top:100%;height:4.62mm;line-height:4.62mm\">22h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER BATSHEVA</b><span>Yael Ben Ezer</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Regard du Cygne</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:38.46153846153847%;height:42.30769230769231%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Yael Ben Ezer</span></div><div class=\"edt-b\" style=\"top:80.76923076923077%;height:19.230769230769234%;left:0%;width:100%;background:#962015;color:#fff\"><b>PRESENTATION PUBLIQUE</b></div></div></div></div></div>",
+  "2027-03-01": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">01 au 05 mars 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\"></div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Pas de cours</span></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div></div></div>",
+  "2027-03-08": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">08 au 12 mars 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div></div></div>",
+  "2027-03-15": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">15 au 19 mars 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div></div></div>",
+  "2027-03-22": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">22 au 26 mars 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div></div></div>",
+  "2027-03-29": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">29 mars au 02 avril 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:4.62mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-h\" style=\"top:0%;height:4.62mm;line-height:4.62mm\">09h00</div><div class=\"edt-h\" style=\"top:3.8461538461538463%;height:4.62mm;line-height:4.62mm\">09h30</div><div class=\"edt-h\" style=\"top:7.6923076923076925%;height:4.62mm;line-height:4.62mm\">10h00</div><div class=\"edt-h\" style=\"top:11.538461538461538%;height:4.62mm;line-height:4.62mm\">10h30</div><div class=\"edt-h\" style=\"top:15.384615384615385%;height:4.62mm;line-height:4.62mm\">11h00</div><div class=\"edt-h\" style=\"top:19.230769230769234%;height:4.62mm;line-height:4.62mm\">11h30</div><div class=\"edt-h\" style=\"top:23.076923076923077%;height:4.62mm;line-height:4.62mm\">12h00</div><div class=\"edt-h\" style=\"top:26.923076923076923%;height:4.62mm;line-height:4.62mm\">12h30</div><div class=\"edt-h\" style=\"top:30.76923076923077%;height:4.62mm;line-height:4.62mm\">13h00</div><div class=\"edt-h\" style=\"top:34.61538461538461%;height:4.62mm;line-height:4.62mm\">13h30</div><div class=\"edt-h\" style=\"top:38.46153846153847%;height:4.62mm;line-height:4.62mm\">14h00</div><div class=\"edt-h\" style=\"top:42.30769230769231%;height:4.62mm;line-height:4.62mm\">14h30</div><div class=\"edt-h\" style=\"top:46.15384615384615%;height:4.62mm;line-height:4.62mm\">15h00</div><div class=\"edt-h\" style=\"top:50%;height:4.62mm;line-height:4.62mm\">15h30</div><div class=\"edt-h\" style=\"top:53.84615384615385%;height:4.62mm;line-height:4.62mm\">16h00</div><div class=\"edt-h\" style=\"top:57.692307692307686%;height:4.62mm;line-height:4.62mm\">16h30</div><div class=\"edt-h\" style=\"top:61.53846153846154%;height:4.62mm;line-height:4.62mm\">17h00</div><div class=\"edt-h\" style=\"top:65.38461538461539%;height:4.62mm;line-height:4.62mm\">17h30</div><div class=\"edt-h\" style=\"top:69.23076923076923%;height:4.62mm;line-height:4.62mm\">18h00</div><div class=\"edt-h\" style=\"top:73.07692307692307%;height:4.62mm;line-height:4.62mm\">18h30</div><div class=\"edt-h\" style=\"top:76.92307692307693%;height:4.62mm;line-height:4.62mm\">19h00</div><div class=\"edt-h\" style=\"top:80.76923076923077%;height:4.62mm;line-height:4.62mm\">19h30</div><div class=\"edt-h\" style=\"top:84.61538461538461%;height:4.62mm;line-height:4.62mm\">20h00</div><div class=\"edt-h\" style=\"top:88.46153846153845%;height:4.62mm;line-height:4.62mm\">20h30</div><div class=\"edt-h\" style=\"top:92.3076923076923%;height:4.62mm;line-height:4.62mm\">21h00</div><div class=\"edt-h\" style=\"top:96.15384615384616%;height:4.62mm;line-height:4.62mm\">21h30</div><div class=\"edt-h\" style=\"top:100%;height:4.62mm;line-height:4.62mm\">22h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Férié</div><div class=\"edt-z edt-vide\" style=\"height:calc(26 * 4.62mm)\"><span>Férié</span></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER CONTEMPO.</b><span>Adrien Martins</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Regard du Cygne</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:38.46153846153847%;height:42.30769230769231%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Adrien Martins</span></div><div class=\"edt-b\" style=\"top:80.76923076923077%;height:19.230769230769234%;left:0%;width:100%;background:#962015;color:#fff\"><b>PRESENTATION PUBLIQUE</b></div></div></div></div></div>",
+  "2027-04-19": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">19 au 23 avril 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\"></div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Pas de cours</span></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER</b><span>Kevin Berriche</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER</b><span>Kevin Berriche</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER</b><span>Kevin Berriche</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER</b><span>Kevin Berriche</span></div></div></div></div></div>",
+  "2027-04-26": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">26 au 30 avril 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:4.62mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-h\" style=\"top:0%;height:4.62mm;line-height:4.62mm\">09h00</div><div class=\"edt-h\" style=\"top:3.8461538461538463%;height:4.62mm;line-height:4.62mm\">09h30</div><div class=\"edt-h\" style=\"top:7.6923076923076925%;height:4.62mm;line-height:4.62mm\">10h00</div><div class=\"edt-h\" style=\"top:11.538461538461538%;height:4.62mm;line-height:4.62mm\">10h30</div><div class=\"edt-h\" style=\"top:15.384615384615385%;height:4.62mm;line-height:4.62mm\">11h00</div><div class=\"edt-h\" style=\"top:19.230769230769234%;height:4.62mm;line-height:4.62mm\">11h30</div><div class=\"edt-h\" style=\"top:23.076923076923077%;height:4.62mm;line-height:4.62mm\">12h00</div><div class=\"edt-h\" style=\"top:26.923076923076923%;height:4.62mm;line-height:4.62mm\">12h30</div><div class=\"edt-h\" style=\"top:30.76923076923077%;height:4.62mm;line-height:4.62mm\">13h00</div><div class=\"edt-h\" style=\"top:34.61538461538461%;height:4.62mm;line-height:4.62mm\">13h30</div><div class=\"edt-h\" style=\"top:38.46153846153847%;height:4.62mm;line-height:4.62mm\">14h00</div><div class=\"edt-h\" style=\"top:42.30769230769231%;height:4.62mm;line-height:4.62mm\">14h30</div><div class=\"edt-h\" style=\"top:46.15384615384615%;height:4.62mm;line-height:4.62mm\">15h00</div><div class=\"edt-h\" style=\"top:50%;height:4.62mm;line-height:4.62mm\">15h30</div><div class=\"edt-h\" style=\"top:53.84615384615385%;height:4.62mm;line-height:4.62mm\">16h00</div><div class=\"edt-h\" style=\"top:57.692307692307686%;height:4.62mm;line-height:4.62mm\">16h30</div><div class=\"edt-h\" style=\"top:61.53846153846154%;height:4.62mm;line-height:4.62mm\">17h00</div><div class=\"edt-h\" style=\"top:65.38461538461539%;height:4.62mm;line-height:4.62mm\">17h30</div><div class=\"edt-h\" style=\"top:69.23076923076923%;height:4.62mm;line-height:4.62mm\">18h00</div><div class=\"edt-h\" style=\"top:73.07692307692307%;height:4.62mm;line-height:4.62mm\">18h30</div><div class=\"edt-h\" style=\"top:76.92307692307693%;height:4.62mm;line-height:4.62mm\">19h00</div><div class=\"edt-h\" style=\"top:80.76923076923077%;height:4.62mm;line-height:4.62mm\">19h30</div><div class=\"edt-h\" style=\"top:84.61538461538461%;height:4.62mm;line-height:4.62mm\">20h00</div><div class=\"edt-h\" style=\"top:88.46153846153845%;height:4.62mm;line-height:4.62mm\">20h30</div><div class=\"edt-h\" style=\"top:92.3076923076923%;height:4.62mm;line-height:4.62mm\">21h00</div><div class=\"edt-h\" style=\"top:96.15384615384616%;height:4.62mm;line-height:4.62mm\">21h30</div><div class=\"edt-h\" style=\"top:100%;height:4.62mm;line-height:4.62mm\">22h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER</b><span>Kevin Berriche</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER</b><span>Kevin Berriche</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER</b><span>Kevin Berriche</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:0%;height:30.76923076923077%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>ATELIER</b><span>Kevin Berriche</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Regard du Cygne</div><div class=\"edt-z\" style=\"height:calc(26 * 4.62mm)\"><div class=\"edt-b\" style=\"top:38.46153846153847%;height:42.30769230769231%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>RESIDENCE</b><span>Kevin Berriche</span></div><div class=\"edt-b\" style=\"top:80.76923076923077%;height:19.230769230769234%;left:0%;width:100%;background:#962015;color:#fff\"><b>PRESENTATION PUBLIQUE</b></div></div></div></div></div>",
+  "2027-05-03": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">03 au 07 mai 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:50%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:50%;height:50%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Zoom</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC1</b><span>Frédéric</span></div><div class=\"edt-b\" style=\"top:37.5%;height:37.5%;left:0%;width:100%;background:#962015;color:#fff\"><b>THEORIE</b><b>ESC2/ESC3</b><span>Frédéric</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Férié</div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Férié</span></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\"></div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Pas de cours</span></div></div></div></div>",
+  "2027-05-10": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">10 au 14 mai 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#3465a4;color:#fff\"><b>CLASSIQUE</b><span>Marie</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:37.5%;left:0%;width:100%;background:#8b1f75;color:#fff\"><b>GRAHAM</b><span>Lucrezia</span></div><div class=\"edt-b\" style=\"top:37.5%;height:62.5%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>PAP</b><span>Lou-Ann</span></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\"></div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Pas de cours</span></div></div></div></div>",
+  "2027-05-17": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">17 au 21 mai 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Férié</div><div class=\"edt-z edt-vide\" style=\"height:calc(8 * 9.40mm)\"><span>Férié</span></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div></div></div>",
+  "2027-05-24": "<div class=\"doc edt\"><div class=\"edt-top\"><span>PLANNING HEBDO</span><span>2026/2027</span></div>\n    <div class=\"edt-tt\"><div class=\"edt-ecole\">ACTS/Ecole de danse contemporaine de Paris®</div><div class=\"edt-dates\">24 au 28 mai 2027</div></div>\n    <div class=\"edt-g\" style=\"padding-bottom:9.40mm\"><div class=\"edt-hc\"><div class=\"edt-jn\"></div><div class=\"edt-l\"></div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-h\" style=\"top:0%;height:9.40mm;line-height:9.40mm\">09h00</div><div class=\"edt-h\" style=\"top:12.5%;height:9.40mm;line-height:9.40mm\">09h30</div><div class=\"edt-h\" style=\"top:25%;height:9.40mm;line-height:9.40mm\">10h00</div><div class=\"edt-h\" style=\"top:37.5%;height:9.40mm;line-height:9.40mm\">10h30</div><div class=\"edt-h\" style=\"top:50%;height:9.40mm;line-height:9.40mm\">11h00</div><div class=\"edt-h\" style=\"top:62.5%;height:9.40mm;line-height:9.40mm\">11h30</div><div class=\"edt-h\" style=\"top:75%;height:9.40mm;line-height:9.40mm\">12h00</div><div class=\"edt-h\" style=\"top:87.5%;height:9.40mm;line-height:9.40mm\">12h30</div><div class=\"edt-h\" style=\"top:100%;height:9.40mm;line-height:9.40mm\">13h00</div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">LUNDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MARDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">MERCREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">JEUDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div><div class=\"edt-j\"><div class=\"edt-jn\">VENDREDI</div><div class=\"edt-l\">Micadanses – Noces</div><div class=\"edt-z\" style=\"height:calc(8 * 9.40mm)\"><div class=\"edt-b\" style=\"top:0%;height:100%;left:0%;width:100%;background:#e8510a;color:#fff\"><b>xxx</b></div></div></div></div></div>"
+ },
+ "edtCss": ".doc.edt{font-family:Arial,Helvetica,sans-serif;width:265mm;margin:0 auto;background:#fff;color:#000;break-after:page}\n.edt-top{background:#962015;color:#fff;font:600 20pt var(--titre,Syne,Arial);display:flex;justify-content:space-between;padding:2mm 4mm 2mm 85mm}\n.edt-tt{border:1px solid #000;border-top:0;padding:3mm 4mm}.edt-ecole{color:#962015;font:600 17pt var(--titre,Syne,Arial)}.edt-dates{font-weight:700;font-size:16pt}\n.edt-g{display:grid;grid-template-columns:20mm repeat(5,1fr);gap:0 3mm;background:#000;border:1px solid #000;border-top:0}\n.edt-g>div{background:#000}.edt-jn{background:#e8e8ea;font-style:italic;font-weight:700;text-align:center;font-size:12pt;height:7mm;line-height:7mm}\n.edt-l{background:#fff;text-align:center;font-weight:700;font-size:12pt;height:7mm;line-height:7mm;border-bottom:1px solid #000}\n.edt-hc .edt-jn,.edt-hc .edt-l{background:#fff}.edt-z{position:relative;background:#000}.edt-hc .edt-z{background:#fff}\n.edt-h{position:absolute;left:0;right:0;height:9.4mm;line-height:9.4mm;padding-left:2mm;font-weight:700;font-size:10pt;border-top:1px solid #000;background:#fff}\n.edt-b{position:absolute;box-sizing:border-box;border:1px solid #000;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:12pt;line-height:1.15;padding:1mm;overflow:hidden;gap:1.5mm}\n.edt-b b{font-weight:700}.edt-b span{font-weight:700}\n.edt-z.edt-vide{background:#fff;display:flex;align-items:center;justify-content:center}.edt-vide span{color:#888;font-style:italic;font-size:11pt}\n@media print{.doc.edt{-webkit-print-color-adjust:exact;print-color-adjust:exact}}",
  "ecole": {
   "nom": "ACTS / École de danse contemporaine de Paris®",
   "courriel": "contact@acts-dance.com",
-  "site": "www.acts-dance.com"
+  "site": "www.acts-dance.com",
+  "whatsapp": ""
  },
  "salles": [
   {
@@ -1515,7 +1547,7 @@
        "t": "THEORIE",
        "p": "Frédéric",
        "g": "ESC1",
-       "k": "bleu"
+       "k": "orange"
       },
       {
        "d": "10:30",
@@ -1523,7 +1555,7 @@
        "t": "THEORIE",
        "p": "Frédéric",
        "g": "ESC2/ESC3",
-       "k": "rouge"
+       "k": "orange"
       }
      ]
     },
@@ -1700,7 +1732,895 @@
      ]
     }
    ]
+  },
+  "2027-03-01": {
+   "jours": [
+    {
+     "lieu": "",
+     "c": []
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "10:30",
+       "f": "13:00",
+       "t": "PAP",
+       "p": "Lou-Ann",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      },
+      {
+       "d": "10:30",
+       "f": "13:00",
+       "t": "PAP",
+       "p": "Lou-Ann",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "10:30",
+       "f": "13:00",
+       "t": "PAP",
+       "p": "Lou-Ann",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      },
+      {
+       "d": "10:30",
+       "f": "13:00",
+       "t": "PAP",
+       "p": "Lou-Ann",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-08": {
+   "jours": [
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    },
+    {
+     "lieu": "Zoom",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "THEORIE",
+       "p": "Frédéric",
+       "g": "ESC1",
+       "k": "rouge"
+      },
+      {
+       "d": "10:30",
+       "f": "12:00",
+       "t": "THEORIE",
+       "p": "Frédéric",
+       "g": "ESC2/ESC3",
+       "k": "rouge"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-15": {
+   "jours": [
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    },
+    {
+     "lieu": "Zoom",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "THEORIE",
+       "p": "Frédéric",
+       "g": "ESC1",
+       "k": "rouge"
+      },
+      {
+       "d": "10:30",
+       "f": "12:00",
+       "t": "THEORIE",
+       "p": "Frédéric",
+       "g": "ESC2/ESC3",
+       "k": "rouge"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-22": {
+   "jours": [
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER CONTEMPO.",
+       "p": "Adrien Martins",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER CONTEMPO.",
+       "p": "Adrien Martins",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Zoom",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "THEORIE",
+       "p": "Frédéric",
+       "g": "ESC1",
+       "k": "rouge"
+      },
+      {
+       "d": "10:30",
+       "f": "12:00",
+       "t": "THEORIE",
+       "p": "Frédéric",
+       "g": "ESC2/ESC3",
+       "k": "rouge"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER CONTEMPO.",
+       "p": "Adrien Martins",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER CONTEMPO.",
+       "p": "Adrien Martins",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-03-29": {
+   "jours": [
+    {
+     "lieu": "",
+     "c": []
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER CONTEMPO.",
+       "p": "Adrien Martins",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER CONTEMPO.",
+       "p": "Adrien Martins",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER CONTEMPO.",
+       "p": "Adrien Martins",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Regard du Cygne",
+     "c": [
+      {
+       "d": "14:00",
+       "f": "19:30",
+       "t": "RESIDENCE",
+       "p": "Adrien Martins",
+       "g": "",
+       "k": "orange"
+      },
+      {
+       "d": "19:30",
+       "f": "22:00",
+       "t": "PRESENTATION PUBLIQUE",
+       "p": "",
+       "g": "",
+       "k": "rouge"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-19": {
+   "jours": [
+    {
+     "lieu": "",
+     "c": []
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-04-26": {
+   "jours": [
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "ATELIER",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Regard du Cygne",
+     "c": [
+      {
+       "d": "14:00",
+       "f": "19:30",
+       "t": "RESIDENCE",
+       "p": "Kevin Berriche",
+       "g": "",
+       "k": "orange"
+      },
+      {
+       "d": "19:30",
+       "f": "22:00",
+       "t": "PRESENTATION PUBLIQUE",
+       "p": "",
+       "g": "",
+       "k": "rouge"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-03": {
+   "jours": [
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "11:00",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "11:00",
+       "f": "13:00",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      }
+     ]
+    },
+    {
+     "lieu": "Zoom",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "THEORIE",
+       "p": "Frédéric",
+       "g": "ESC1",
+       "k": "rouge"
+      },
+      {
+       "d": "10:30",
+       "f": "12:00",
+       "t": "THEORIE",
+       "p": "Frédéric",
+       "g": "ESC2/ESC3",
+       "k": "rouge"
+      }
+     ]
+    },
+    {
+     "lieu": "",
+     "c": []
+    },
+    {
+     "lieu": "",
+     "c": []
+    }
+   ]
+  },
+  "2027-05-10": {
+   "jours": [
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "10:30",
+       "f": "13:00",
+       "t": "PAP",
+       "p": "Lou-Ann",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      },
+      {
+       "d": "10:30",
+       "f": "13:00",
+       "t": "PAP",
+       "p": "Lou-Ann",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "CLASSIQUE",
+       "p": "Marie",
+       "g": "",
+       "k": "bleu"
+      },
+      {
+       "d": "10:30",
+       "f": "13:00",
+       "t": "PAP",
+       "p": "Lou-Ann",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "10:30",
+       "t": "GRAHAM",
+       "p": "Lucrezia",
+       "g": "",
+       "k": "violet"
+      },
+      {
+       "d": "10:30",
+       "f": "13:00",
+       "t": "PAP",
+       "p": "Lou-Ann",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "",
+     "c": []
+    }
+   ]
+  },
+  "2027-05-17": {
+   "jours": [
+    {
+     "lieu": "",
+     "c": []
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-05-24": {
+   "jours": [
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    },
+    {
+     "lieu": "Micadanses – Noces",
+     "c": [
+      {
+       "d": "09:00",
+       "f": "13:00",
+       "t": "xxx",
+       "p": "",
+       "g": "",
+       "k": "orange"
+      }
+     ]
+    }
+   ]
   }
  },
- "genere": "2026-12-17T20:14:46.608Z"
+ "genere": "2026-12-18T05:37:23.655Z"
 }
