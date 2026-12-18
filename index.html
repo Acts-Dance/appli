@@ -31,7 +31,7 @@ header{position:sticky;top:0;z-index:6;background:var(--carte);border-bottom:1px
 .hd h1{font:500 19px var(--titre);color:var(--rouge-txt);margin:0;line-height:1.1}
 .hd small{display:block;font-size:12px;color:var(--ink)}
 nav{display:flex;overflow-x:auto;padding:0 6px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
-nav button{flex:1 0 auto;background:none;border:0;border-bottom:3px solid transparent;font:600 14px Arial;color:var(--muted);padding:9px 10px 8px;white-space:nowrap}
+nav button{flex:1 0 auto;background:none;border:0;border-bottom:3px solid transparent;font:600 13.5px Arial;color:var(--muted);padding:9px 7px 8px;white-space:nowrap}
 nav button.on{color:var(--rouge-txt);border-bottom-color:var(--rouge-txt)}
 main{padding:12px 12px calc(24px + env(safe-area-inset-bottom));max-width:1100px;margin:0 auto}
 h2{font:500 20px var(--titre);margin:4px 0 10px;color:var(--ink)}
@@ -72,7 +72,7 @@ a{color:var(--rouge-txt)}
 </head>
 <body>
 <header><div class="hd"><img src="logo.jpg" alt="ACTS"><div><h1>ACTS</h1><small>École de danse contemporaine de Paris</small></div></div>
-<nav id="nav"><button data-v="semaine">Semaine</button><button data-v="almanach">Almanach</button><button data-v="contacts">Contacts</button><button data-v="envoyer">Envoyer</button></nav></header>
+<nav id="nav"><button data-v="semaine">Semaine</button><button data-v="presentations">Présentations</button><button data-v="almanach">Almanach</button><button data-v="contacts">Contacts</button><button data-v="envoyer">Envoyer</button></nav></header>
 <main id="m"><p class="pied">Chargement…</p></main>
 <script>
 'use strict';
@@ -119,19 +119,26 @@ function telechargerIcs(l){ const t=icsSemaine(l); if (!t) return; const nom=`AC
   if (/iphone|ipad|ipod/i.test(navigator.userAgent)){ location.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(t); return; }
   const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([t],{type:'text/calendar;charset=utf-8'})); a.download=nom; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },4000); }
 // prochaine présentation publique au Regard du Cygne (dates de l'almanach), avec l'heure si le planning de la semaine la donne
-function prochainePresentation(){ const auj=iso(new Date()), dates=[].concat(...(D.almanach||[]).map(a=>a.regard||[])).filter(d=>d>=auj).sort(); if (!dates.length) return null;
+function listePresentations(){ const auj=iso(new Date());
+  if (Array.isArray(D.presentations)) return D.presentations.filter(p=>p.date>=auj).sort((a,b)=>a.date.localeCompare(b.date)).map(p=>({...p, salle:salle('Regard du Cygne')}));
+  const P=prochainePresentation0(); return P?[P]:[]; }
+function prochainePresentation(){ return listePresentations()[0]||null; }
+function prochainePresentation0(){ const auj=iso(new Date()), dates=[].concat(...(D.almanach||[]).map(a=>a.regard||[])).filter(d=>d>=auj).sort(); if (!dates.length) return null;
   const d=dates[0], S=(D.semaines||{})[lundiDe(d)], i=Math.round((dt(d)-dt(lundiDe(d)))/864e5), j=S&&S.jours&&S.jours[i], c=j&&(j.c||[]).find(x=>/pr[ée]sentation/i.test(x.t||''));
   return {date:d, heure:c?c.d:'', salle:salle('Regard du Cygne')}; }
-function cartePresentation(){ const P=prochainePresentation(); if (!P) return '';
-  return `<div class="card pres"><h3>Prochaine présentation publique</h3><p style="margin:2px 0 4px"><b>${esc(jourLong(P.date))} ${esc(P.date.slice(0,4))}</b>${P.heure?` à ${esc(hm(P.heure))}`:''}</p>
-    ${P.salle?`<div class="lieu"><a href="${carteUrl(P.salle.adresse)}" target="_blank" rel="noopener">Regard du Cygne</a> — ${esc(P.salle.adresse)}</div>`:''}
-    <div class="rang"><button class="btn pri" id="inviter">Inviter ma famille et mes amis</button></div></div>`; }
-function inviter(){ const P=prochainePresentation(); if (!P) return;
-  const txt=`Je danse lors de la présentation publique d’ACTS / École de danse contemporaine de Paris, le ${jourLong(P.date)} ${P.date.slice(0,4)}${P.heure?' à '+hm(P.heure):''}, au Regard du Cygne${P.salle?', '+P.salle.adresse:''}. Viens me voir !`;
+function cartePresentation(P, n){
+  return `<div class="card${n===0?' pres':''}"><h3>${n===0?'Prochaine présentation':'Présentation'}</h3><p style="margin:2px 0 4px"><b>${esc(jourLong(P.date))} ${esc(P.date.slice(0,4))}</b>${P.heure?` à ${esc(hm(P.heure))}`:''}</p>
+    ${P.salle?`<div class="lieu"><a href="${carteUrl(P.salle.adresse)}" target="_blank" rel="noopener">Regard du Cygne</a> — ${esc(P.salle.adresse)}</div>`:'<div class="lieu">Regard du Cygne</div>'}
+    <div class="rang">${P.billet?`<a class="btn pri" href="${esc(P.billet)}" target="_blank" rel="noopener">Réserver</a>`:''}<button class="btn${P.billet?'':' pri'}" data-inv="${n}">Inviter ma famille et mes amis</button></div></div>`; }
+function presentations(){ const L=listePresentations();
+  $('#m').innerHTML=(L.length?`<p class="lieu" style="margin:0 0 10px">Les présentations publiques d’ACTS au Regard du Cygne. Invite ta famille et tes amis${L.some(p=>p.billet)?', qui réservent leur place avec le bouton « Réserver »':''}.</p>`+L.map(cartePresentation).join(''):'<div class="note">Pas de présentation publique annoncée pour le moment.</div>')+pied();
+  $$('[data-inv]').forEach(b=>b.onclick=()=>inviter(L[+b.dataset.inv])); }
+function inviter(P){ if (!P) return;
+  const txt=`Je danse lors de la présentation publique d’ACTS / École de danse contemporaine de Paris, le ${jourLong(P.date)} ${P.date.slice(0,4)}${P.heure?' à '+hm(P.heure):''}, au Regard du Cygne${P.salle?', '+P.salle.adresse:''}. Viens me voir !${P.billet?'\nRéservation : '+P.billet:''}`;
   if (navigator.share) navigator.share({title:'Présentation publique d’ACTS', text:txt}).catch(()=>{});
   else location.href=`mailto:?subject=${encodeURIComponent('Présentation publique d’ACTS')}&body=${encodeURIComponent(txt)}`; }
 function boutonWhatsapp(){ const u=(D.ecole||{}).whatsapp; return u ? `<a class="btn wa" href="${esc(u)}" target="_blank" rel="noopener">Rejoindre le groupe ACTS sur WhatsApp</a>` : ''; }
-function aff(){ $$('#nav button').forEach(b=>b.classList.toggle('on', b.dataset.v===vue)); ({semaine, almanach, contacts, envoyer})[vue](); window.scrollTo(0,0); }
+function aff(){ $$('#nav button').forEach(b=>b.classList.toggle('on', b.dataset.v===vue)); ({semaine, presentations, almanach, contacts, envoyer})[vue](); window.scrollTo(0,0); }
 function bandeauInstall(){
   const deja=window.matchMedia('(display-mode: standalone)').matches || navigator.standalone; if (deja || lire('install-vu')) return '';
   const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
@@ -157,10 +164,8 @@ function semaine(){
 </div>`; }
   if (G) h+=`<div class="outils"><span>Le planning de la semaine</span><button class="btn" id="zoom">${grand?'Ajuster à l’écran':'Agrandir'}</button></div><div class="grille${grand?' grand':''}"><div class="zoom">${G}</div></div>`+(S?`<div class="rang" style="margin:-4px 0 12px"><button class="btn" id="agenda">Ajouter la semaine à mon agenda</button></div>`:'');
   else h+=`<div class="note">${A && !A.cours ? 'Pas de cours cette semaine.' : 'Le planning de cette semaine n’est pas encore publié.'}</div>`;
-  h+=cartePresentation();
   $('#m').innerHTML=h+pied(); brancherInstall(); requestAnimationFrame(ajuster); marquerVue(lundi);
   if ($('#agenda')) $('#agenda').onclick=()=>telechargerIcs(lundi);
-  if ($('#inviter')) $('#inviter').onclick=inviter;
   $$('[data-sem]').forEach(a=>a.onclick=e=>{ e.preventDefault(); lundi=a.dataset.sem; semaine(); });
   $('#prec').onclick=()=>{ lundi=ajoute(lundi,-7); semaine(); }; $('#suiv').onclick=()=>{ lundi=ajoute(lundi,7); semaine(); };
   if ($('#zoom')) $('#zoom').onclick=()=>{ grand=!grand; semaine(); };
