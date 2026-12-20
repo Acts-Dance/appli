@@ -65,7 +65,6 @@ select,input,textarea{width:100%;font:16px Arial;padding:11px;border:1px solid v
 a{color:var(--rouge-txt)}
 .modif{background:var(--red);color:#fff;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-weight:700}.modif a{color:#fff}
 .pres{border-left:5px solid var(--ink)}
-.wa{display:flex;align-items:center;gap:8px;justify-content:center;background:#1f8f4e;border-color:#1f8f4e;color:#fff}
 .rang{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 </style>
 <style id="edtCss"></style>
@@ -137,7 +136,6 @@ function inviter(P){ if (!P) return;
   const txt=`Je danse lors de la présentation publique d’ACTS / École de danse contemporaine de Paris, le ${jourLong(P.date)} ${P.date.slice(0,4)}${P.heure?' à '+hm(P.heure):''}, au Regard du Cygne${P.salle?', '+P.salle.adresse:''}. Viens me voir !${P.billet?'\nRéservation : '+P.billet:''}`;
   if (navigator.share) navigator.share({title:'Présentation publique d’ACTS', text:txt}).catch(()=>{});
   else location.href=`mailto:?subject=${encodeURIComponent('Présentation publique d’ACTS')}&body=${encodeURIComponent(txt)}`; }
-function boutonWhatsapp(){ const u=(D.ecole||{}).whatsapp; return u ? `<a class="btn wa" href="${esc(u)}" target="_blank" rel="noopener">Rejoindre le groupe ACTS sur WhatsApp</a>` : ''; }
 function aff(){ $$('#nav button').forEach(b=>b.classList.toggle('on', b.dataset.v===vue)); ({semaine, presentations, almanach, contacts, envoyer})[vue](); window.scrollTo(0,0); }
 function bandeauInstall(){
   const deja=window.matchMedia('(display-mode: standalone)').matches || navigator.standalone; if (deja || lire('install-vu')) return '';
@@ -177,7 +175,7 @@ function almanach(){
   const m=new Date().getMonth(), idx=[8,9,10,11,0,1,2,3,4,5].indexOf(m), z=$('.alm-z'); if (z && idx>0) z.scrollLeft=Math.max(0,(z.scrollWidth/10)*idx-20);
 }
 function contacts(){ const E=D.ecole||{};
-  $('#m').innerHTML=(E.whatsapp?`<div class="card"><h3>Le groupe ACTS sur WhatsApp</h3><p style="margin:0 0 10px">Les annonces de l’école (dont les codes d’entrée de Micadanses) et la discussion entre élèves.</p>${boutonWhatsapp()}</div>`:'')+`<div class="card"><h3>${esc(E.nom||'ACTS')}</h3><p style="margin:6px 0 0">Courriel : <a href="mailto:${esc(E.courriel)}">${esc(E.courriel)}</a>${E.site?`<br>Site : <a href="https://${esc(E.site.replace(/^https?:\/\//,''))}" target="_blank" rel="noopener">${esc(E.site.replace(/^https?:\/\//,''))}</a>`:''}</p></div>
+  $('#m').innerHTML=`<div class="card"><h3>${esc(E.nom||'ACTS')}</h3><p style="margin:6px 0 0">Courriel : <a href="mailto:${esc(E.courriel)}">${esc(E.courriel)}</a>${E.site?`<br>Site : <a href="https://${esc(E.site.replace(/^https?:\/\//,''))}" target="_blank" rel="noopener">${esc(E.site.replace(/^https?:\/\//,''))}</a>`:''}</p></div>
     ${(D.salles||[]).map(s=>`<div class="card"><h3>${esc(s.nom)}</h3><p style="margin:4px 0 8px">${esc(s.adresse)}</p><a class="btn" href="${carteUrl(s.adresse)}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block">Plan et itinéraire</a></div>`).join('')}`+pied(); }
 function envoyer(){ const E=D.ecole||{};
   $('#m').innerHTML=`<div class="card"><h3>Envoyer une pièce pour ton dossier</h3><p style="margin:0">Prends la photo de ton document, puis prépare le courriel ici : il part de ta messagerie vers ${esc(E.courriel)}. Ajoute la photo en pièce jointe avant d’envoyer.</p>
