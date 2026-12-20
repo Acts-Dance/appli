@@ -35,8 +35,7 @@
  "ecole": {
   "nom": "ACTS / École de danse contemporaine de Paris®",
   "courriel": "contact@acts-dance.com",
-  "site": "www.acts-dance.com",
-  "whatsapp": "https://chat.whatsapp.com/Coqy4pENyDzAcLsDQRR74G"
+  "site": "www.acts-dance.com"
  },
  "salles": [
   {
@@ -2654,5 +2653,5 @@
    ]
   }
  },
- "genere": "2026-12-18T18:39:49.483Z"
+ "genere": "2026-12-20T14:46:17.705Z"
 }
