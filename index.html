@@ -249,14 +249,24 @@ function envoyer(){ const E=D.ecole||{};
     const quand=au && au>du ? `du ${jourLong(du)} au ${jourLong(au)} ${au.slice(0,4)}` : `le ${jourLong(du)} ${du.slice(0,4)}`;
     const objet=`Absence – ${qui} – ${quand}`, corps=`Bonjour,\n\nJe serai absent(e) ${quand}.${motif?`\n\nMotif : ${motif}`:''}\n\n${qui}`;
     location.href=`mailto:${E.courriel}?subject=${encodeURIComponent(objet)}&body=${encodeURIComponent(corps)}`; }; }
-const pied=()=>`<div class="pied">${D&&D.genere?`Mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®</div>`;
+const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.1.7</div>`;
 window.addEventListener('beforeinstallprompt', e=>{ e.preventDefault(); window.__promptInstall=e; if (D && vue==='semaine') semaine(); });
 window.addEventListener('appinstalled', ()=>{ ecrire('install-vu','1'); if (D && vue==='semaine') semaine(); });
-// bouton « retour » du téléphone : chaque onglet ouvert est une étape de l'historique ; on revient à l'onglet précédent au lieu de quitter l'appli
+// bouton « retour » du téléphone : chaque onglet ouvert est une étape de l'historique ; on revient à l'onglet précédent.
+// Au premier onglet, un appui affiche « Appuie encore sur retour pour quitter » : il faut un 2e appui dans les 2,5 s pour fermer l'appli.
 const VUES=['semaine','presentations','almanach','retenir','artistes','reglements','ressources','contacts','envoyer'];
+let armeQuitter=null;
+function bulle(t){ let b=document.getElementById('bulle'); if (!b){ b=document.createElement('div'); b.id='bulle'; b.style.cssText='position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#14161c;color:#fff;padding:10px 16px;border-radius:22px;font:14px Arial;z-index:50;box-shadow:0 4px 14px rgba(0,0,0,.25);max-width:90vw;text-align:center'; document.body.appendChild(b); }
+  b.textContent=t; b.style.display='block'; clearTimeout(b._t); b._t=setTimeout(()=>{ b.style.display='none'; },2500); }
 $$('#nav button').forEach(b=>b.onclick=()=>{ if (b.dataset.v===vue) return; vue=b.dataset.v; try{ history.pushState({vue},'','#'+vue); }catch(e){} aff(); });
-window.addEventListener('popstate', e=>{ const v=(e.state&&e.state.vue)||(location.hash.slice(1))||'semaine'; vue=VUES.includes(v)?v:'semaine'; if (D) aff(); });
-{ const h=location.hash.slice(1); if (VUES.includes(h)) vue=h; try{ history.replaceState({vue},'',location.hash||''); }catch(e){} }
+window.addEventListener('popstate', e=>{
+  if (e.state && e.state.garde){ // retour depuis le premier onglet
+    bulle('Appuie encore sur « retour » pour quitter l’appli');
+    clearTimeout(armeQuitter); armeQuitter=setTimeout(()=>{ try{ history.pushState({vue},'','#'+vue); }catch(x){} },2500);
+    return; }
+  const v=(e.state&&e.state.vue)||(location.hash.slice(1))||'semaine'; vue=VUES.includes(v)?v:'semaine'; if (D) aff(); });
+{ const h=location.hash.slice(1); if (VUES.includes(h)) vue=h;
+  try{ history.replaceState({garde:true},'',location.pathname+location.search); history.pushState({vue},'','#'+vue); }catch(e){} }
 async function charger(){
   try { const r=await fetch('donnees.json',{cache:'no-cache'}); if(!r.ok) throw new Error(r.status); D=await r.json(); }
   catch(e){ $('#m').innerHTML='<div class="note">Impossible de charger le planning. Vérifie ta connexion, puis rouvre l’appli.</div>'; return; }
