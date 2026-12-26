@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ACTS</title>
-<meta name="description" content="L’appli des élèves d’ACTS / École de danse contemporaine de Paris : planning de la semaine, almanach de la saison, contacts.">
+<meta name="description" content="L’appli des élèves d’ACTS / École de danse contemporaine de Paris : planning de la semaine, almanach de la saison, règlements, contacts.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14161c" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
@@ -71,7 +71,7 @@ a{color:var(--rouge-txt)}
 </head>
 <body>
 <header><div class="hd"><img src="logo.jpg" alt="ACTS"><div><h1>ACTS</h1><small>École de danse contemporaine de Paris</small></div></div>
-<nav id="nav"><button data-v="semaine">Semaine</button><button data-v="presentations">Présentations</button><button data-v="almanach">Almanach</button><button data-v="contacts">Contacts</button><button data-v="envoyer">Envoyer</button></nav></header>
+<nav id="nav"><button data-v="semaine">Semaine</button><button data-v="presentations">Présentations</button><button data-v="almanach">Almanach</button><button data-v="reglements">Règlements</button><button data-v="contacts">Contacts</button><button data-v="envoyer">Envoyer</button></nav></header>
 <main id="m"><p class="pied">Chargement…</p></main>
 <script>
 'use strict';
@@ -136,7 +136,7 @@ function inviter(P){ if (!P) return;
   const txt=`Je danse lors de la présentation publique d’ACTS / École de danse contemporaine de Paris, le ${jourLong(P.date)} ${P.date.slice(0,4)}${P.heure?' à '+hm(P.heure):''}, au Regard du Cygne${P.salle?', '+P.salle.adresse:''}. Viens me voir !${P.billet?'\nRéservation : '+P.billet:''}`;
   if (navigator.share) navigator.share({title:'Présentation publique d’ACTS', text:txt}).catch(()=>{});
   else location.href=`mailto:?subject=${encodeURIComponent('Présentation publique d’ACTS')}&body=${encodeURIComponent(txt)}`; }
-function aff(){ $$('#nav button').forEach(b=>b.classList.toggle('on', b.dataset.v===vue)); ({semaine, presentations, almanach, contacts, envoyer})[vue](); window.scrollTo(0,0); }
+function aff(){ $$('#nav button').forEach(b=>b.classList.toggle('on', b.dataset.v===vue)); ({semaine, presentations, almanach, reglements, contacts, envoyer})[vue](); window.scrollTo(0,0); }
 function bandeauInstall(){
   const deja=window.matchMedia('(display-mode: standalone)').matches || navigator.standalone; if (deja || lire('install-vu')) return '';
   const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
@@ -168,12 +168,29 @@ function semaine(){
   $('#prec').onclick=()=>{ lundi=ajoute(lundi,-7); semaine(); }; $('#suiv').onclick=()=>{ lundi=ajoute(lundi,7); semaine(); };
   if ($('#zoom')) $('#zoom').onclick=()=>{ grand=!grand; semaine(); };
 }
+// « À retenir » : échéances de la saison, validées par la direction ; chaque ligne disparaît une fois sa date passée (fin = dernier jour concerné)
+const ECHEANCES=[
+ {fin:'2027-01-15', quand:'Vendredi 15 janvier 2027', quoi:'Fin du premier semestre.'},
+ {fin:'2027-04-02', quand:'Semaine du 29 mars au 2 avril 2027', quoi:'Semaine d’évaluation de fin de semestre en contemporain (Adrien Martins) : le professeur porte une attention particulière à chaque étudiant pendant toute la semaine.'},
+ {fin:'2027-03-31', quand:'Avant le 31 mars 2027', quoi:'Réinscription en 2e ou 3e année pour 2027-2028, avec un acompte de 1 000 € sur l’année suivante.'},
+ {fin:'2027-05-14', quand:'Semaine du 10 au 14 mai 2027', quoi:'Semaine d’évaluation de fin de semestre en classique et en Graham : chaque professeur porte une attention particulière à chaque étudiant pendant toute la semaine.'},
+ {fin:'2027-05-14', quand:'Vendredi 14 mai 2027, le matin', quoi:'Épreuves de fin d’études de 3e année (présentation du PAP et soutenance du TEP). Présentation des PAP et des notes artistiques des ESC2.'},
+ {fin:'2027-09-01', quand:'1er juillet et 1er septembre 2027', quoi:'Frais de scolarité 2027-2028 : deux versements de 2 700 €.'}];
+function aRetenir(){ const auj=iso(new Date()), L=ECHEANCES.filter(e=>e.fin>=auj);
+  return `<div class="card"><h3>À retenir en ${esc(D.saison||'')}</h3>${L.map(e=>`<div class="cr"><div class="pa" style="background:var(--red)"></div><div><div class="tt">${esc(e.quand)}</div><div class="pf">${esc(e.quoi)}</div></div></div>`).join('')}
+    <div class="cr"><div class="pa" style="background:var(--ink)"></div><div><div class="tt">Pièces du dossier</div><div class="pf">Attestation de responsabilité civile, certificat médical et photo d’identité : envoie-les depuis l’onglet « Envoyer » si ce n’est pas déjà fait.</div></div></div></div>`; }
 function almanach(){
-  if (!D.almanachHTML){ $('#m').innerHTML=`<div class="note">L’almanach de la saison n’est pas encore publié.</div>`+pied(); return; }
-  $('#m').innerHTML=`<p class="lieu" style="margin:0 0 8px">Fais glisser vers la gauche pour voir toute la saison, de septembre à juin.</p><div class="alm-z">${D.almanachHTML}</div>`+pied();
+  if (!D.almanachHTML){ $('#m').innerHTML=aRetenir()+`<div class="note">L’almanach de la saison n’est pas encore publié.</div>`+pied(); return; }
+  $('#m').innerHTML=aRetenir()+`<p class="lieu" style="margin:0 0 8px">Fais glisser vers la gauche pour voir toute la saison, de septembre à juin.</p><div class="alm-z">${D.almanachHTML}</div>`+pied();
   // place le mois en cours à l'écran
   const m=new Date().getMonth(), idx=[8,9,10,11,0,1,2,3,4,5].indexOf(m), z=$('.alm-z'); if (z && idx>0) z.scrollLeft=Math.max(0,(z.scrollWidth/10)*idx-20);
 }
+function reglements(){
+  const R=[{t:'Règlement intérieur',v:'Version du 7 mars 2026',f:'reglement-interieur-2026.pdf',o:'9 pages'},
+           {t:'Règlement des études',v:'Version 2026-2027',f:'reglement-des-etudes-2026-2027.pdf',o:'13 pages'}];
+  $('#m').innerHTML=`<p class="lieu" style="margin:0 0 10px">Les règlements en vigueur à ACTS. Ton inscription vaut acceptation de ces règlements : prends le temps de les lire.</p>`
+    +R.map(r=>`<div class="card"><h3>${r.t}</h3><p class="lieu" style="margin:0 0 8px">${r.v} — PDF, ${r.o}</p><div class="rang" style="margin-top:0"><a class="btn pri" href="${r.f}" target="_blank" rel="noopener">Lire</a><a class="btn" href="${r.f}" download>Télécharger</a></div></div>`).join('')
+    +`<p class="lieu" style="margin:4px 0 0">Une question sur un règlement ? Écris à <a href="mailto:${esc((D.ecole||{}).courriel||'contact@acts-dance.com')}">${esc((D.ecole||{}).courriel||'contact@acts-dance.com')}</a>.</p>`+pied(); }
 function contacts(){ const E=D.ecole||{};
   $('#m').innerHTML=`<div class="card"><h3>${esc(E.nom||'ACTS')}</h3><p style="margin:6px 0 0">Courriel : <a href="mailto:${esc(E.courriel)}">${esc(E.courriel)}</a>${E.site?`<br>Site : <a href="https://${esc(E.site.replace(/^https?:\/\//,''))}" target="_blank" rel="noopener">${esc(E.site.replace(/^https?:\/\//,''))}</a>`:''}</p></div>
     ${(D.salles||[]).map(s=>`<div class="card"><h3>${esc(s.nom)}</h3><p style="margin:4px 0 8px">${esc(s.adresse)}</p><a class="btn" href="${carteUrl(s.adresse)}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block">Plan et itinéraire</a></div>`).join('')}`+pied(); }
