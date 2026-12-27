@@ -53,6 +53,9 @@ h3{font:500 16px var(--titre);margin:0 0 6px}
 .grille .zoom{transform-origin:top left}
 .grille.grand{overflow:auto;-webkit-overflow-scrolling:touch}
 .outils{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:-4px 0 8px;font-size:13px;color:var(--muted)}
+#zsem.vers-g{animation:vgauche .22s ease-out}#zsem.vers-d{animation:vdroite .22s ease-out}
+@keyframes vgauche{from{transform:translateX(40px);opacity:.25}to{transform:none;opacity:1}}@keyframes vdroite{from{transform:translateX(-40px);opacity:.25}to{transform:none;opacity:1}}
+.glisse{margin:-4px 0 12px;font-size:13px}
 .alm-z{background:#fff;border:1px solid var(--line);border-radius:12px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:6px}
 .alm-z .alm{min-width:980px}
 .note{background:var(--carte);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
@@ -147,12 +150,13 @@ function ajuster(){ const g=$('.grille'), z=$('.grille .zoom'), doc=z&&z.firstEl
   if (grand){ z.style.transform=''; g.style.height=''; return; }
   const w=doc.scrollWidth, s=Math.min(1,(g.clientWidth-16)/w); z.style.transform=`scale(${s})`; g.style.height=(doc.scrollHeight*s+16)+'px'; }
 window.addEventListener('resize', ajuster);
-function semaine(){
+function semaine(sens){
   lundi ||= lundiParDefaut(); const modif=semainesModifiees(); const S=(D.semaines||{})[lundi], G=(D.grilles||{})[lundi], A=(D.almanach||[]).find(a=>a.lundi===lundi), auj=iso(new Date());
   let h=bandeauInstall();
   if (modif.includes(lundi)) h+=`<div class="modif">Le planning de cette semaine a changé depuis ta dernière visite.</div>`;
   const autres=modif.filter(k=>k!==lundi);
   if (autres.length) h+=`<div class="modif">Planning modifié : ${autres.map(k=>`<a href="#" data-sem="${k}">semaine du ${esc(titreSemaine(k))}</a>`).join(', ')}</div>`;
+  h+=`<div id="zsem">`;
   h+=`<div class="barre"><button class="btn" id="prec" aria-label="Semaine précédente">◀</button><div class="t">Semaine du ${esc(titreSemaine(lundi))}</div><button class="btn" id="suiv" aria-label="Semaine suivante">▶</button></div>`;
   if (A && A.libelle) h+=`<div class="note"><b>${esc(A.libelle)}</b>${(A.regard||[]).length?`<br><span style="color:var(--red)">Présentation publique au Regard du Cygne : ${A.regard.map(d=>{ const x=dt(d); return `${JOURS[x.getDay()]} ${x.getDate()} ${MOIS[x.getMonth()]}`; }).join(', ')}</span>`:''}</div>`;
   const i=Math.round((dt(auj)-dt(lundi))/864e5);
@@ -162,10 +166,12 @@ function semaine(){
 </div>`; }
   if (G) h+=`<div class="outils"><span>Le planning de la semaine</span><button class="btn" id="zoom">${grand?'Ajuster à l’écran':'Agrandir'}</button></div><div class="grille${grand?' grand':''}"><div class="zoom">${G}</div></div>`+(S?`<div class="rang" style="margin:-4px 0 12px"><button class="btn" id="agenda">Ajouter la semaine à mon agenda</button></div>`:'');
   else h+=`<div class="note">${A && !A.cours ? 'Pas de cours cette semaine.' : 'Le planning de cette semaine n’est pas encore publié.'}</div>`;
-  $('#m').innerHTML=h+pied(); brancherInstall(); requestAnimationFrame(ajuster); marquerVue(lundi);
+  if (!lire('glisse-sem')) h+=`<p class="lieu glisse">Astuce : fais glisser le planning du pouce vers la gauche ou la droite pour changer de semaine.</p>`;
+  h+=`</div>`;
+  $('#m').innerHTML=h+pied(); if (sens){ const z=$('#zsem'); z.classList.add(sens>0?'vers-g':'vers-d'); } brancherInstall(); requestAnimationFrame(ajuster); marquerVue(lundi);
   if ($('#agenda')) $('#agenda').onclick=()=>telechargerIcs(lundi);
   $$('[data-sem]').forEach(a=>a.onclick=e=>{ e.preventDefault(); lundi=a.dataset.sem; semaine(); });
-  $('#prec').onclick=()=>{ lundi=ajoute(lundi,-7); semaine(); }; $('#suiv').onclick=()=>{ lundi=ajoute(lundi,7); semaine(); };
+  $('#prec').onclick=()=>{ lundi=ajoute(lundi,-7); semaine(-1); }; $('#suiv').onclick=()=>{ lundi=ajoute(lundi,7); semaine(1); };
   if ($('#zoom')) $('#zoom').onclick=()=>{ grand=!grand; semaine(); };
 }
 // « À retenir » : échéances de la saison, validées par la direction ; chaque ligne disparaît une fois sa date passée (fin = dernier jour concerné)
@@ -249,7 +255,7 @@ function envoyer(){ const E=D.ecole||{};
     const quand=au && au>du ? `du ${jourLong(du)} au ${jourLong(au)} ${au.slice(0,4)}` : `le ${jourLong(du)} ${du.slice(0,4)}`;
     const objet=`Absence – ${qui} – ${quand}`, corps=`Bonjour,\n\nJe serai absent(e) ${quand}.${motif?`\n\nMotif : ${motif}`:''}\n\n${qui}`;
     location.href=`mailto:${E.courriel}?subject=${encodeURIComponent(objet)}&body=${encodeURIComponent(corps)}`; }; }
-const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.1.9</div>`;
+const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.1.10</div>`;
 window.addEventListener('beforeinstallprompt', e=>{ e.preventDefault(); window.__promptInstall=e; if (D && vue==='semaine') semaine(); });
 window.addEventListener('appinstalled', ()=>{ ecrire('install-vu','1'); if (D && vue==='semaine') semaine(); });
 // bouton « retour » du téléphone : chaque onglet ouvert est une étape de l'historique ; on revient à l'onglet précédent.
@@ -272,13 +278,15 @@ async function charger(){
   catch(e){ $('#m').innerHTML='<div class="note">Impossible de charger le planning. Vérifie ta connexion, puis rouvre l’appli.</div>'; return; }
   $('#edtCss').textContent=D.edtCss||''; lireVus(); aff(); }
 charger();
-// glisser du pouce vers la gauche ou la droite = onglet suivant ou précédent (sauf dans une zone qui défile elle-même de côté, comme l'almanach)
-(()=>{ let x0=0,y0=0,t0=0,ok=false;
+// glisser du pouce vers la gauche ou la droite = onglet suivant ou précédent (sauf dans une zone qui défile elle-même de côté, comme l'almanach) ;
+// dans l'onglet Semaine, glisser sur le planning = semaine suivante ou précédente
+(()=>{ let x0=0,y0=0,t0=0,ok=false,sem=false;
   const defile=el=>{ for (let e=el; e && e.id!=='m'; e=e.parentElement){ const s=getComputedStyle(e); if (/(auto|scroll)/.test(s.overflowX) && e.scrollWidth>e.clientWidth+2) return true; } return false; };
   const m=document.getElementById('m');
-  m.addEventListener('touchstart',e=>{ if (e.touches.length!==1){ ok=false; return; } const t=e.touches[0]; x0=t.clientX; y0=t.clientY; t0=Date.now(); ok=!defile(e.target) && !e.target.closest('input,textarea,select'); },{passive:true});
+  m.addEventListener('touchstart',e=>{ if (e.touches.length!==1){ ok=false; return; } const t=e.touches[0]; x0=t.clientX; y0=t.clientY; t0=Date.now(); ok=!defile(e.target) && !e.target.closest('input,textarea,select'); sem=vue==='semaine' && !!e.target.closest('#zsem'); },{passive:true});
   m.addEventListener('touchend',e=>{ if (!ok) return; ok=false; const t=e.changedTouches[0], dx=t.clientX-x0, dy=t.clientY-y0;
     if (Math.abs(dx)<70 || Math.abs(dy)>Math.abs(dx)*0.6 || Date.now()-t0>700) return;
+    if (sem && D){ const k=dx<0?1:-1; lundi=ajoute(lundi,7*k); ecrire('glisse-sem','1'); semaine(k); return; }
     const B=[...document.querySelectorAll('#nav button')]; if (!B.length) return;
     const i=B.findIndex(b=>b.dataset.v===vue), j=i+(dx<0?1:-1); if (i<0 || j<0 || j>=B.length) return;
     B[j].click(); B[j].scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'}); },{passive:true});
