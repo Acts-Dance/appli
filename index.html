@@ -255,7 +255,7 @@ function envoyer(){ const E=D.ecole||{};
     const quand=au && au>du ? `du ${jourLong(du)} au ${jourLong(au)} ${au.slice(0,4)}` : `le ${jourLong(du)} ${du.slice(0,4)}`;
     const objet=`Absence – ${qui} – ${quand}`, corps=`Bonjour,\n\nJe serai absent(e) ${quand}.${motif?`\n\nMotif : ${motif}`:''}\n\n${qui}`;
     location.href=`mailto:${E.courriel}?subject=${encodeURIComponent(objet)}&body=${encodeURIComponent(corps)}`; }; }
-const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.1.10</div>`;
+const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.1.11</div>`;
 window.addEventListener('beforeinstallprompt', e=>{ e.preventDefault(); window.__promptInstall=e; if (D && vue==='semaine') semaine(); });
 window.addEventListener('appinstalled', ()=>{ ecrire('install-vu','1'); if (D && vue==='semaine') semaine(); });
 // bouton « retour » du téléphone : chaque onglet ouvert est une étape de l'historique ; on revient à l'onglet précédent.
