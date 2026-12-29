@@ -1,6 +1,6 @@
 // Appli élèves ACTS : l'appli fonctionne hors connexion ; l'emploi du temps est toujours redemandé en priorité au réseau.
-const VERSION='acts-eleves-2.2.6';
-const FICHIERS=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','favicon.png','logo.jpg','reglement-interieur-2026.pdf','reglement-des-etudes-2027-2028.pdf'];
+const VERSION='acts-eleves-2.2.10';
+const FICHIERS=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','favicon.png','logo.jpg','reglement-interieur-2026.pdf','reglement-des-etudes.pdf'];
 self.addEventListener('install', e=>{ e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FICHIERS)).then(()=>self.skipWaiting())); });
 self.addEventListener('activate', e=>{ e.waitUntil(caches.keys().then(L=>Promise.all(L.filter(k=>k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim())); });
 self.addEventListener('fetch', e=>{
