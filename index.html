@@ -230,7 +230,7 @@ function almanach(){
 }
 function reglements(){
   const R=[{t:'Règlement intérieur',v:'Mis à jour le 31 décembre 2026',f:'reglement-interieur-2026.pdf',o:'11 pages'},
-           {t:'Règlement des études',v:'Mis à jour le 31 décembre 2026',f:'reglement-des-etudes.pdf',o:'14 pages'}];
+           {t:'Règlement des études',v:'Mis à jour le 31 décembre 2026',f:'reglement-des-etudes.pdf',o:'16 pages'}];
   $('#m').innerHTML=`<p class="lieu" style="margin:0 0 10px">Les règlements en vigueur à ACTS, toujours à jour. Une copie t’est remise avant de signer ton inscription ou ta réinscription : prends le temps de les lire.</p>`
     +R.map(r=>`<div class="card"><h3>${r.t}</h3><p class="lieu" style="margin:0 0 8px">${r.v} — PDF, ${r.o}</p><div class="rang" style="margin-top:0"><a class="btn pri" href="${r.f}" target="_blank" rel="noopener">Lire</a><a class="btn" href="${r.f}" download>Télécharger</a></div></div>`).join('')
     +`<p class="lieu" style="margin:4px 0 0">Une question sur un règlement ? Écris à <a href="mailto:${esc((D.ecole||{}).courriel||'contact@acts-dance.com')}">${esc((D.ecole||{}).courriel||'contact@acts-dance.com')}</a>.</p>`+pied(); }
@@ -255,7 +255,7 @@ function envoyer(){ const E=D.ecole||{};
     const quand=au && au>du ? `du ${jourLong(du)} au ${jourLong(au)} ${au.slice(0,4)}` : `le ${jourLong(du)} ${du.slice(0,4)}`;
     const objet=`Absence – ${qui} – ${quand}`, corps=`Bonjour,\n\nJe serai absent(e) ${quand}.${motif?`\n\nMotif : ${motif}`:''}\n\n${qui}`;
     location.href=`mailto:${E.courriel}?subject=${encodeURIComponent(objet)}&body=${encodeURIComponent(corps)}`; }; }
-const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.2.22</div>`;
+const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.2.26</div>`;
 window.addEventListener('beforeinstallprompt', e=>{ e.preventDefault(); window.__promptInstall=e; if (D && vue==='semaine') semaine(); });
 window.addEventListener('appinstalled', ()=>{ ecrire('install-vu','1'); if (D && vue==='semaine') semaine(); });
 // bouton « retour » du téléphone : chaque onglet ouvert est une étape de l'historique ; on revient à l'onglet précédent.
