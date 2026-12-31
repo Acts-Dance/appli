@@ -181,7 +181,7 @@ const ECHEANCES=[
  {fin:'2027-03-31', quand:'Avant le 31 mars 2027', quoi:'Réinscription en 2e ou 3e année pour 2027-2028, avec un acompte de 1 000 € sur l’année suivante.'},
  {fin:'2027-05-14', quand:'Semaine du 10 au 14 mai 2027', quoi:'Semaine d’évaluation de fin de semestre en classique et en Graham : chaque professeur porte une attention particulière à chaque étudiant pendant toute la semaine.'},
  {fin:'2027-05-14', quand:'Vendredi 14 mai 2027, le matin', quoi:'Épreuves de fin d’études de 3e année (présentation du PAP et soutenance du TEP). Présentation des PAP et des notes artistiques des ESC2.'},
- {fin:'2027-09-01', quand:'1er juillet et 1er septembre 2027', quoi:'Frais de scolarité 2027-2028 : deux versements de 2 700 €.'}];
+ {fin:'2027-09-01', quand:'1er juillet et 1er septembre 2027', quoi:'Réinscriptions en ESC2 et ESC3 pour 2027-2028 : solde des frais de scolarité, soit 1 700 € le 1er juillet (acompte de 1 000 € déjà déduit) et 2 700 € le 1er septembre.'}];
 function aRetenir(){ const auj=iso(new Date()), L=ECHEANCES.filter(e=>e.fin>=auj);
   return `<div class="card"><h3>À retenir en ${esc(D.saison||'')}</h3>${L.map(e=>`<div class="cr"><div class="pa" style="background:var(--red)"></div><div><div class="tt">${esc(e.quand)}</div><div class="pf">${esc(e.quoi)}</div></div></div>`).join('')}
     <div class="cr"><div class="pa" style="background:var(--ink)"></div><div><div class="tt">Pièces du dossier</div><div class="pf">Attestation de responsabilité civile, certificat médical et photo d’identité : envoie-les depuis l’onglet « Envoyer » si ce n’est pas déjà fait.</div></div></div></div>`; }
@@ -255,7 +255,7 @@ function envoyer(){ const E=D.ecole||{};
     const quand=au && au>du ? `du ${jourLong(du)} au ${jourLong(au)} ${au.slice(0,4)}` : `le ${jourLong(du)} ${du.slice(0,4)}`;
     const objet=`Absence – ${qui} – ${quand}`, corps=`Bonjour,\n\nJe serai absent(e) ${quand}.${motif?`\n\nMotif : ${motif}`:''}\n\n${qui}`;
     location.href=`mailto:${E.courriel}?subject=${encodeURIComponent(objet)}&body=${encodeURIComponent(corps)}`; }; }
-const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.2.21</div>`;
+const pied=()=>`<div class="pied">${D&&D.genere?`Planning mis à jour le ${dt(D.genere.slice(0,10)).getDate()} ${MOIS[dt(D.genere.slice(0,10)).getMonth()]} ${D.genere.slice(0,4)}<br>`:''}ACTS / École de danse contemporaine de Paris®<br>Version 2.2.22</div>`;
 window.addEventListener('beforeinstallprompt', e=>{ e.preventDefault(); window.__promptInstall=e; if (D && vue==='semaine') semaine(); });
 window.addEventListener('appinstalled', ()=>{ ecrire('install-vu','1'); if (D && vue==='semaine') semaine(); });
 // bouton « retour » du téléphone : chaque onglet ouvert est une étape de l'historique ; on revient à l'onglet précédent.
